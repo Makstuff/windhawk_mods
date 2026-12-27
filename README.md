@@ -2,22 +2,26 @@
 
 Two standalone [Windhawk](https://windhawk.net/) mods for Windows 11 (tested on Windows 11 26H2 / build `10.0.26300` with Windhawk 1.7.3):
 
-1. **[`vertical-taskbar-launcher-grid.wh.cpp`](vertical-taskbar-launcher-grid.wh.cpp)** — *Vertical Taskbar Multi-Column App Grid & Compact Tray*
+1. **[`vertical-taskbar-launcher-grid.wh.cpp`](vertical-taskbar-launcher-grid.wh.cpp)** — *Vertical Taskbar Multi-Column App Grid*
 2. **[`edge-volume-scroll.wh.cpp`](edge-volume-scroll.wh.cpp)** — *Screen Edge & Taskbar Volume Scroll*
 
 ---
 
-## 1. Vertical Taskbar Multi-Column App Grid & Compact Tray
+## 1. Vertical Taskbar Multi-Column App Grid
 
 > Thanks to AI I finally put together my dream taskbar configuration. It has multiple columns for app buttons at the top, one window stack and a compressed tray area. Code is a vibecoded mess of course, but at least everything looks perfect to me from the outside, drag and drop is fully working and it is customizable by a set of options.
 
-![Vertical Taskbar Multi-Column App Grid & Compact Tray](screenshot.png)
+![Vertical Taskbar Multi-Column App Grid](screenshot.png)
+
+### Highly Recommended Pairing
+
+- **[Taskbar tray icon spacing and grid](https://windhawk.net/mods/taskbar-notification-icon-spacing)** — **Highly recommended** alongside this mod for the compressed system tray shown in the screenshot (suggested: **5–6 icons per row**, e.g. `Tray icon rows: 6`, `Tray icon width: 26`).
+- **[Disable grouping on the taskbar](https://windhawk.net/mods/taskbar-grouping)** — Set to **Pinned items remain in place** (`keepInPlace`).
 
 ### Features
 
 - **Multi-Column Launcher Grid (Top)**: Places **Start** in the top-left cell `(row 0, col 0)`, followed by pinned app launchers flowing across 4 columns by default (configurable `1–8`). Outer top/left/right gaps move icons visually inward while keeping click hitboxes flush to the screen edges and top-left corner.
 - **1-Column Stacked Windows (Below)**: Open/running window buttons stay in a single full-width column directly below the launcher grid with full window titles and icons, cleanly hiding the side running/progress indicator bars (`hideWindowIndicators`).
-- **Compact System Tray Icons**: Packs vertical taskbar tray icons into 6 columns per row by default (configurable `1–10`) with `26 px` row height.
 - **Full Drag-and-Drop & Hover Tooltips**: Supports 2D reordering of pinned grid icons (with Start locked in the corner), 1-column reordering of running windows, jump-list alignment, and per-cell hover tooltips.
 
 ### Default Settings
@@ -32,9 +36,6 @@ Two standalone [Windhawk](https://windhawk.net/) mods for Windows 11 (tested on 
 | `gridRightGap` | `6` | Visual outer gap in px at the right edge (`0–32`); hitboxes stay flush to the right edge. |
 | `includeSystemButtonsInGrid` | `true` | Include compact Task View / icon-only Search buttons after Start. |
 | `hideWindowIndicators` | `true` | Hide side running-state handle bars and app progress bars. |
-| `customizeTrayIcons` | `true` | Enable compact multi-column tray icons on vertical taskbar. |
-| `trayIconsPerRow` | `6` | Target tray icons per row (`1–10`). |
-| `trayRowHeight` | `26` | Row height in px for tray icons (`16–64`; Windows default `44`). |
 
 ---
 
