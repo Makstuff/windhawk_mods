@@ -9,7 +9,7 @@ Two standalone [Windhawk](https://windhawk.net/) mods for Windows 11 (tested on 
 
 ## 1. Vertical Taskbar Multi-Column App Grid
 
-> Thanks to AI I finally put together my dream taskbar configuration. It has multiple columns for app buttons at the top, one window stack and a compressed tray area. Code is a vibecoded mess of course, but at least everything looks perfect to me from the outside, drag and drop is fully working and it is customizable by a set of options.
+> Thanks to AI I finally put together my dream taskbar configuration. It has multiple columns for app buttons at the top and one window stack below. Code is a vibecoded mess of course, but at least everything looks perfect to me from the outside, drag and drop is fully working and it is customizable by a set of options.
 
 ![Vertical Taskbar Multi-Column App Grid](screenshot.png)
 
