@@ -4,6 +4,7 @@ Two standalone [Windhawk](https://windhawk.net/) mods for Windows 11 (tested on 
 
 1. **[`vertical-taskbar-launcher-grid.wh.cpp`](vertical-taskbar-launcher-grid.wh.cpp)** — *Vertical Taskbar Multi-Column App Grid*
 2. **[`edge-volume-scroll.wh.cpp`](edge-volume-scroll.wh.cpp)** — *Screen Edge & Taskbar Volume Scroll*
+3. **[`taskbar-clock-clear-notifications.wh.cpp`](taskbar-clock-clear-notifications.wh.cpp)** — *Clear notifications on middle click*
 
 ---
 
@@ -48,3 +49,9 @@ Two standalone [Windhawk](https://windhawk.net/) mods for Windows 11 (tested on 
 - Adjust master volume with the mouse scroll wheel over the **taskbar** and/or along any enabled **Top**, **Bottom**, **Left**, or **Right** screen edge (multi-monitor aware).
 - Configurable edge trigger thickness (`1–64 px`), volume step (`1–20%`), middle-click mute toggle, Windows volume OSD display, and fullscreen suppression.
 - Uses a dedicated low-level mouse hook thread (`WH_MOUSE_LL`) and an asynchronous Core Audio worker thread with high-res wheel accumulation and message coalescing.
+
+---
+
+## 3. Clear notifications on middle click
+
+Middle-click the clock or notification bell in the Windows 11 taskbar to clear all notifications. Runs as a zero-injection Windhawk tool mod.
