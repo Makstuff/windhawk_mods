@@ -20,7 +20,7 @@ a vibecoded mess of course, but at least everything looks perfect to me from the
 outside, drag and drop is fully working and it is customizable by a set of
 options.
 
-![Vertical Taskbar Multi-Column App Grid](https://raw.githubusercontent.com/Makstuff/windhawk_vertical_taskbar/main/screenshot.png)
+![Vertical Taskbar Multi-Column App Grid](https://raw.githubusercontent.com/Makstuff/my_windhawk_mods/main/screenshot.png)
 
 ## Highly Recommended Pairing
 

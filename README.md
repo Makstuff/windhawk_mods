@@ -1,6 +1,6 @@
-# Windhawk Vertical Taskbar & Edge Volume Mods
+# My Windhawk Mods
 
-Two standalone [Windhawk](https://windhawk.net/) mods for Windows 11 (tested on Windows 11 26H2 / build `10.0.26300` with Windhawk 1.7.3):
+A collection of standalone [Windhawk](https://windhawk.net/) mods for Windows 11:
 
 1. **[`vertical-taskbar-launcher-grid.wh.cpp`](vertical-taskbar-launcher-grid.wh.cpp)** — *Vertical Taskbar Multi-Column App Grid*
 2. **[`edge-volume-scroll.wh.cpp`](edge-volume-scroll.wh.cpp)** — *Screen Edge & Taskbar Volume Scroll*
@@ -54,4 +54,4 @@ Two standalone [Windhawk](https://windhawk.net/) mods for Windows 11 (tested on 
 
 ## 3. Clear notifications on middle click
 
-Middle-click the clock or notification bell in the Windows 11 taskbar to clear all notifications. Runs as a zero-injection Windhawk tool mod.
+Middle-click the clock or notification bell in the Windows 11 taskbar to clear all notifications immediately (cannot be undone). Runs as a zero-injection Windhawk tool mod with options to keep the Notification Center closed when closed (default) or close it when open (default).
